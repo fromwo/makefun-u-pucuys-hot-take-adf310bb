@@ -1,6 +1,10 @@
 import * as fs from "node:fs";
 import * as path from "node:path";
 
+// Hot take: code you cannot explain is not delegated work but abandoned
+// work. The sting is that "delegation" without understanding is abdication,
+// and it names the concrete habit — shipping lines you cannot explain —
+// rather than a vague mood about AI agents.
 const ENTRY: string =
   "If you cannot explain every line your coding agent wrote, you did not delegate the work, you abandoned it.";
 
